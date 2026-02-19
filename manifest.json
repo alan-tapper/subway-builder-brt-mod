@@ -1,0 +1,10 @@
+{
+    "id": "com.alantapper.brt",
+    "name": "BRT",
+    "description": "Adds Bus Rapid Transit (BRT) to the game as a 'train' type. BRT can run at grade and has lower costs to build and operate, but cannot carry as many passengers as Light or Heavy Metro. Add a second 'car' to get an articulated (bendy) bus.",
+    "version": "1.0.0",
+    "author": {
+        "name": "Alan Tapper"
+    },
+    "main": "index.js"
+}
